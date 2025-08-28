@@ -34,6 +34,8 @@ const int PRECIO_PANDEBONO = 3000;
  */
 const int PRECIO_SANDWICH = 8500;
 
+const int PRECIO_CHOCOLATE = 3500;
+
 // --- Descuentos (% expresado de 0.0 a 1.0) ---
 /**
  * @brief Descuento aplicado a estudiantes (10%).
@@ -48,7 +50,8 @@ const double DESCUENTO_PROFESOR = 0.05;
 /**
  * @brief Descuento aplicado a visitantes (0%).
  */
-const double DESCUENTO_VISITANTE = 0.00;
+const double DESCUENTO_VISITANTE = 0.15;
+const double DESCUENTO_TRABAJADORES = 0.18;
 
 /**
  * @brief Máximo número de ítems distintos que se pueden registrar en un pedido.
@@ -143,5 +146,10 @@ void mostrarResumenPedido(const int codigos[], const int cantidades[], int canti
  * @param cantidadItemsRegistrados Referencia al número de ítems registrados en el pedido.
  */
 void prediligenciarProductosDemo(int codigos[], int cantidades[], int& cantidadItemsRegistrados);
+
+void obtenerProductoMasCaro(const int codigos[], const int cantidades[], int cantidadItemsRegistrados);
+
+bool validarPreciosPositivos();
+void eliminarProducto(int codigos[], int cantidades[], int& cantidadItemsRegistrados);
 
 #endif //CAFE_H
